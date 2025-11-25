@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>微信收款助手使用指南</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/font-awesome@4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#07C160', // 微信绿色
+                        secondary: '#F5F5F5',
+                        dark: '#1A1A1A',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <style type="text/tailwindcss">
+        @layer utilities {
+            .step-number {
+                @apply w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold;
+            }
+            .step-card {
+                @apply bg-white rounded-xl shadow-md p-6 transition-all duration-300 hover:shadow-lg;
+            }
+            .img-container {
+                @apply rounded-lg overflow-hidden border border-gray-200 my-4;
+            }
+            .sidebar {
+                @apply fixed left-0 top-0 h-full bg-white/90 shadow-md z-40 transition-all duration-300;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans text-dark" style="background: linear-gradient(200deg, pink, #918ef9);">
+    <!-- 左侧导航栏（二维码） -->
+    <aside class="sidebar w-64 flex flex-col items-center py-8 px-4 hidden md:block">
+        <div class="text-center">
+            <div class="w-20 h-20 mx-auto rounded-full overflow-hidden mb-4 border-2 border-primary/30">
+                <!-- 头像 -->
+                <img src="./小梦.jpg" alt="小梦头像" class="w-full h-full object-cover">
+            </div>
+            <h3 class="text-lg font-bold mb-1">小梦</h3>
+            <p class="text-sm text-gray-500 mb-4">(业务合作)</p>
+            
+            <!-- 二维码 -->
+            <div class="bg-white p-4 rounded-lg shadow-sm border border-gray-100 inline-block mb-3">
+                <img src="./二维码.png" alt="小梦的微信二维码" class="w-40 h-40 object-cover">
+            </div>
+            
+            <p class="text-sm text-gray-600">扫一扫上面的二维码图案，加我为朋友。</p>
+            
+            <!-- 分隔线 -->
+            <div class="my-6 w-full border-t border-gray-200"></div>
+            
+            <p class="text-xs text-gray-500">
+                <i class="fa fa-info-circle text-primary mr-1"></i>
+                有任何问题可添加微信咨询
+            </p>
+        </div>
+    </aside>
+
+    <!-- 顶部导航 -->
+    <header class="bg-white shadow-sm sticky top-0 z-50 md:ml-64">
+        <div class="container mx-auto px-4 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <i class="fa fa-weixin text-primary text-2xl"></i>
+                <h1 class="text-xl font-bold">微信收款助手使用指南</h1>
+            </div>
+            <div class="text-gray-500 text-sm">
+                <i class="fa fa-clock-o mr-1"></i>更新于 2026年
+            </div>
+        </div>
+    </header>
+
+    <!-- 主要内容 -->
+    <main class="container mx-auto px-4 py-8 md:ml-64">
+        <!-- 介绍部分 -->
+        <section class="mb-12 text-center">
+            <div class="inline-block px-4 py-1 bg-primary/10 text-primary rounded-full text-sm font-medium mb-4">
+                微信小程序教程
+            </div>
+            <h2 class="text-[clamp(1.5rem,3vw,2.5rem)] font-bold mb-4">微信收款助手使用步骤</h2>
+            <p class="text-gray-600 max-w-2xl mx-auto">
+                本指南将详细介绍如何使用微信收款助手小程序，帮助你快速完成店铺收款设置，
+                轻松管理订单和收款信息。
+            </p>
+        </section>
+
+        <!-- 步骤展示区 -->
+        <section class="max-w-4xl mx-auto">
+            <!-- 步骤1 -->
+            <div class="step-card mb-8">
+                <div class="flex items-start mb-4">
+                    <div class="step-number mr-4">1</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">微信搜索微信收款助手</h3>
+                        <p class="text-gray-600 mb-4">打开微信，在搜索栏输入"微信收款助手"，找到对应的小程序并点击进入。</p>
+                        <div class="img-container">
+                            <img src="./1.png" 
+                                 alt="微信搜索界面" 
+                                 class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 步骤2 -->
+            <div class="step-card mb-8">
+                <div class="flex items-start mb-4">
+                    <div class="step-number mr-4">2</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">进入小程序主界面</h3>
+                        <p class="text-gray-600 mb-4">点击进入微信收款助手小程序，你将看到小程序的主界面。</p>
+                        <div class="img-container">
+                            <img src="./2.png" 
+                                 alt="小程序主界面" 
+                                 class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 步骤3 -->
+            <div class="step-card mb-8">
+                <div class="flex items-start mb-4">
+                    <div class="step-number mr-4">3</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">点击中间经营收款</h3>
+                        <p class="text-gray-600 mb-4">在小程序主界面中，找到并点击中间的"经营收款"选项。</p>
+                        <div class="img-container">
+                            <img src="./3.png" 
+                                 alt="经营收款入口" 
+                                 class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 步骤4 -->
+            <div class="step-card mb-8">
+                <div class="flex items-start mb-4">
+                    <div class="step-number mr-4">4</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">点击立即申请</h3>
+                        <p class="text-gray-600 mb-4">进入经营收款页面后，点击"立即申请"按钮，开始设置你的收款服务。</p>
+                        <div class="img-container">
+                            <img src="./4.png" 
+                                 alt="立即申请" 
+                                 class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 步骤5-6 -->
+            <div class="step-card mb-8">
+                <div class="flex items-start mb-4">
+                    <div class="step-number mr-4">5</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">完善经营资料并进行认证</h3>
+                        <p class="text-gray-600 mb-4">
+                            填写并完善你的经营资料，包括实名认证和经营信息。提交后会要求进行人脸认证，
+                            认证通过后选择经营项目。<br><br>
+                            <strong>注意：</strong>如果没有营业许可证，不要选择食品类，选其他项目即可，不影响实际售卖食品。
+                        </p>
+                        <div class="img-container">
+                            <img src="./5.png" 
+                                 alt="完善经营资料" 
+                                 class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 步骤7-9 -->
+            <div class="step-card mb-8">
+                <div class="flex items-start mb-4">
+                    <div class="step-number mr-4">6</div>
+                    <div>
+                        <h3 class="text-xl font-bold mb-2">完善信息并开始使用</h3>
+                        <p class="text-gray-600 mb-4">
+                            继续完善小程序里的各种信息，完成后就可以开始使用收款功能了。系统界面简洁直观，
+                            你可以轻松管理订单、查看收款记录等。
+                        </p>
+                        <div class="img-container">
+                            <img src="./6.png" 
+                                 alt="订单管理" 
+                                 class="w-full h-auto object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 提示信息 -->
+            <div class="bg-primary/10 border border-primary/20 rounded-xl p-4 mt-10">
+                <div class="flex items-start">
+                    <i class="fa fa-lightbulb-o text-primary text-xl mt-1 mr-3"></i>
+                    <div>
+                        <h4 class="font-bold text-primary mb-2">使用提示</h4>
+                        <p class="text-gray-700 text-sm">
+                            如果你在设置过程中有任何疑问，可以随时咨询微信客服或联系我们获取帮助。
+                            完成设置后，你可以使用多种收款工具，包括经营收款码、扫码收款、收款单等，
+                            并能方便地管理所有订单和收款记录。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-white border-t border-gray-200 mt-16 md:ml-64">
+        <div class="container mx-auto px-4 py-6 text-center text-gray-500 text-sm">
+            <p>© 2026 微信收款助手使用指南 - 如有疑问请联系客服</p>
+        </div>
+    </footer>
+
+    <!-- 返回顶部按钮 -->
+    <button id="backToTop" class="fixed bottom-6 right-6 bg-primary text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center opacity-0 transition-opacity duration-300">
+        <i class="fa fa-arrow-up"></i>
+    </button>
+
+    <script>
+        // 返回顶部按钮功能
+        const backToTopButton = document.getElementById('backToTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                backToTopButton.classList.replace('opacity-0', 'opacity-100');
+            } else {
+                backToTopButton.classList.replace('opacity-100', 'opacity-0');
+            }
+        });
+        
+        backToTopButton.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // 图片加载错误处理
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.src = 'https://picsum.photos/600/400?grayscale&blur=2';
+                this.alt = '图片加载失败';
+            });
+        });
+    </script>
+</body>
+</html>
